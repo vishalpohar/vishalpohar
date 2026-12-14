@@ -4,8 +4,6 @@
 
 ---
 
-### Selected Web Engineering
-
 #### [EasyBuy](https://easybuyz.vercel.app) · [Source Code](https://github.com/vishalpohar/ecommerce-store)
 Full-stack MERN e-commerce storefront and seller analytics dashboard built for transactional safety and low-latency catalog browsing.
 - **Payments & Idempotency:** Engineered Stripe Checkout and webhook fulfillment with locked pricing metadata, unique session deduplication, and non-blocking order image snapshots.
