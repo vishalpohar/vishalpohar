@@ -9,7 +9,7 @@ Full-stack MERN e-commerce storefront and seller analytics dashboard built for t
 - **Payments & Idempotency:** Engineered Stripe Checkout and webhook fulfillment with locked pricing metadata, unique session deduplication, and non-blocking order image snapshots.
 - **Performance & Auth:** Cut catalog read latency with Upstash Redis caching, JWT access/refresh token rotation with role-based access control (`customer` / `seller`), and responsive `AVIF`/`WebP` asset delivery.
 - **Seller Tooling:** Built `7d`/`30d`/`90d` Recharts revenue analytics and integrated Google Gemini API to generate product descriptions inside the listing workflow.
-- **Stack:** `React` `Tailwind CSS` `Zustand` `Node.js` `Express` `MongoDB` `Upstash Redis` `Stripe` `Cloudinary` `Gemini API`
+- **Stack:** `React` `Tailwind CSS` `TanStack Query` `Node.js` `Express` `MongoDB` `Upstash Redis` `Stripe` `Cloudinary` `Gemini API`
 
 #### [AI Support Assistant](https://github.com/vishalpohar/ai-support-assistant)
 Full-stack Retrieval-Augmented Generation (RAG) web application for uploading PDF documents and querying their contents with context-grounded answers.
