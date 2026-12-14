@@ -4,7 +4,7 @@
 
 ---
 
-#### [EasyBuy](https://easybuyz.vercel.app) · [Source Code](https://github.com/vishalpohar/ecommerce-store)
+#### [EasyBuy](https://easybuyz.vercel.app) · [Source Code](https://github.com/vishalpohar/easybuyz)
 Full-stack MERN e-commerce storefront and seller analytics dashboard built for transactional safety and low-latency catalog browsing.
 - **Payments & Idempotency:** Engineered Stripe Checkout and webhook fulfillment with locked pricing metadata, unique session deduplication, and non-blocking order image snapshots.
 - **Performance & Auth:** Cut catalog read latency with Upstash Redis caching, JWT access/refresh token rotation with role-based access control (`customer` / `seller`), and responsive `AVIF`/`WebP` asset delivery.
